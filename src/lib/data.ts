@@ -6,11 +6,10 @@ import type {
   OrderStatus,
 } from '@/lib/types';
 import {
-  Bicycle,
   Bike,
   Car,
   Truck,
-  Drone,
+  Send,
   User as UserIcon,
   Package,
   Clock,
@@ -124,7 +123,7 @@ export const transportationOptions: TransportationOption[] = [
     value: 'bicycle',
     label: 'Bicycle',
     description: 'Short distances, small packages',
-    icon: Bicycle,
+    icon: Bike,
   },
   {
     value: 'motorbike',
@@ -148,7 +147,7 @@ export const transportationOptions: TransportationOption[] = [
     value: 'drone',
     label: 'Drone',
     description: 'Urgent, lightweight & small items',
-    icon: Drone,
+    icon: Send,
   },
 ];
 
