@@ -13,14 +13,32 @@ import {
 } from '@/components/ui/dropdown-menu';
 import Link from 'next/link';
 import { LogOut, User, Settings } from 'lucide-react';
+import { usePathname } from 'next/navigation';
 
 export function UserNav() {
+  const pathname = usePathname();
+  const role = pathname.split('/')[1] || 'customer';
+
   // In a real app, user data would come from context or a hook
-  const user = {
-    name: 'Admin User',
-    email: 'admin@lagosconnect.com',
-    avatarUrl: 'https://picsum.photos/seed/avatar5/100/100',
-  };
+  const users = {
+    admin: {
+      name: 'Admin User',
+      email: 'administrator@email.com',
+      avatarUrl: 'https://picsum.photos/seed/avatar5/100/100',
+    },
+    customer: {
+      name: 'Customer User',
+      email: 'customer@email.com',
+      avatarUrl: 'https://picsum.photos/seed/avatar1/100/100',
+    },
+    driver: {
+      name: 'Driver User',
+      email: 'driver@email.com',
+      avatarUrl: 'https://picsum.photos/seed/avatar3/100/100',
+    }
+  }
+
+  const user = users[role as keyof typeof users] || users.customer;
 
   const getInitials = (name: string) => {
     return name
