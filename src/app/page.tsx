@@ -35,7 +35,7 @@ export default function Home() {
             </h1>
             <p className="mt-6 max-w-2xl mx-auto text-lg text-foreground/80">
               Fast, reliable, and intelligent delivery services right at your
-              fingertips. From a single document to a truckload, Lagos Connect
+              fingertips. From a single document to a truckload, Integrity logistics
               has you covered.
             </p>
             <div className="mt-10">
@@ -142,7 +142,7 @@ export default function Home() {
 
       <footer className="bg-card border-t">
         <div className="container mx-auto px-4 py-6 text-center text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Lagos Connect. All Rights Reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Integrity logistics. All Rights Reserved.</p>
         </div>
       </footer>
     </div>

@@ -12,7 +12,7 @@ export function Logo({ className }: { className?: string }) {
       )}
     >
       <Icons.logo className="h-6 w-6" />
-      <span className="hidden sm:inline-block">Lagos Connect</span>
+      <span className="hidden sm:inline-block">Integrity logistics</span>
     </Link>
   );
 }
